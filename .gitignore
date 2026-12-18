@@ -1,0 +1,17 @@
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local secrets, runtime configs, encrypted bundles & backups (must NEVER be committed)
+*.key
+secret.key
+local-config.json
+*.session.enc
+backups/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp.*

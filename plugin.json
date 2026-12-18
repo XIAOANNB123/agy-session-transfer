@@ -1,0 +1,11 @@
+{
+  "name": "agy-session-transfer",
+  "displayName": "LAN Session Transfer (Route X)",
+  "version": "0.2.0",
+  "description": "Zero-dependency encrypted single-session cold migrator for Antigravity over a shared LAN/cloud drive with v2 streaming HKDF-SHA256 + AES-256-GCM, SQLite online backup, single-pass protobuf remapping, downgrade guards, and scoped rollback.",
+  "suggestedPrompts": [
+    "/session-export 把当前会话安全热导出到共享目录",
+    "列出当前项目在共享目录中的所有加密会话包（带解密标题与步数）",
+    "运行 agy-session-transfer doctor 检查双机环境与项目注册状态"
+  ]
+}
